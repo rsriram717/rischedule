@@ -2,6 +2,12 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Working here
+
+**General ways of working** (scope, planning, lifecycle, code, safety) are in the personal master, "Rishi's ways of working", and aren't repeated here. If it isn't already in your context, read it in `rsriram717/dante` at `docs/ways-of-working.md`, or tell me you can't. This file covers only what's specific to this repo, and wins where they differ.
+
+This repo uses `npm`, not `bun`.
+
 ## Commands
 
 ```bash
